@@ -23,7 +23,7 @@ const team = [
     role: "Managing Partner",
     image: "/team/deborah-burris.jpg",
     imagePosition: "center 25%",
-    bio: "Managing Partner of Closer Secrets and a seasoned sales executive with more than 30 years of experience building and leading high-performing revenue teams. Since joining the firm in 2017, she has helped scale the organization into a leader in high-ticket sales, overseeing a team of more than 150 sales professionals who have generated hundreds of millions in revenue for leading brands. Earlier in her career, Deborah held leadership roles in the pharmaceutical industry with organizations later acquired by Pfizer. She is co-author of The Ultimate Playbook for High Performing Sales Teams and is currently completing the Harvard Business School Owner/President Management Program (OPM65).",
+    bio: "Managing Partner of Closer Secrets and a sales executive with more than 30 years of experience building and leading sales teams. Since joining Closer Secrets in 2017, she has helped grow the firm into a leader in high-ticket sales, overseeing a team of more than 150 sales professionals who have generated hundreds of millions of dollars in revenue for clients. Before joining Closer Secrets, Deborah held leadership roles in the pharmaceutical industry at companies later acquired by Pfizer. She co-authored The Ultimate Playbook for High Performing Sales Teams and is a graduate of Harvard Business School’s Owner/President Management Program (OPM 65).",
     highlights: ["30 Years Strategic Leadership", "Harvard Business School OPM"],
   },
   {
