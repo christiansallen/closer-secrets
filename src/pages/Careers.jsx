@@ -631,20 +631,100 @@ function ApplicationSection() {
 
             <div>
               <label
-                htmlFor="phone"
-                className="block text-sm font-medium text-brand-gray mb-2"
-              >
-                Phone
+              htmlFor="phone"
+              className="block text-sm font-medium text-brand-gray mb-2"
+            >
+                Phone <span aria-hidden="true" className="text-red-400">*</span>
               </label>
               <input
                 type="tel"
                 id="phone"
                 name="phone"
+                autoComplete="tel"
                 required
                 className="w-full bg-brand-black border border-white/10 rounded-[var(--radius-card)] px-4 py-3.5 text-white text-sm placeholder-brand-gray-dark focus:outline-none focus:border-brand-red/50 focus:ring-1 focus:ring-brand-red/50 transition-colors"
                 placeholder="(555) 123-4567"
               />
             </div>
+
+            <div className="grid sm:grid-cols-2 gap-6">
+              <div>
+                <label
+                  htmlFor="state"
+                  className="block text-sm font-medium text-brand-gray mb-2"
+                >
+                  State <span aria-hidden="true" className="text-red-400">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="state"
+                  name="state"
+                  autoComplete="address-level1"
+                  required
+                  className="w-full bg-brand-black border border-white/10 rounded-[var(--radius-card)] px-4 py-3.5 text-white text-sm placeholder-brand-gray-dark focus:outline-none focus:border-brand-red/50 focus:ring-1 focus:ring-brand-red/50 transition-colors"
+                  placeholder="Enter your state or province"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="country"
+                  className="block text-sm font-medium text-brand-gray mb-2"
+                >
+                  Country <span aria-hidden="true" className="text-red-400">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="country"
+                  name="country"
+                  autoComplete="country-name"
+                  required
+                  className="w-full bg-brand-black border border-white/10 rounded-[var(--radius-card)] px-4 py-3.5 text-white text-sm placeholder-brand-gray-dark focus:outline-none focus:border-brand-red/50 focus:ring-1 focus:ring-brand-red/50 transition-colors"
+                  placeholder="Enter your country"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label
+                htmlFor="timezoneAvailability"
+                className="block text-sm font-medium text-brand-gray mb-2"
+              >
+                Timezone Availability{" "}
+                <span aria-hidden="true" className="text-red-400">*</span>
+              </label>
+              <select
+                id="timezoneAvailability"
+                name="timezoneAvailability"
+                defaultValue=""
+                aria-describedby="timezoneAvailabilityHelp"
+                required
+                className="w-full bg-brand-black border border-white/10 rounded-[var(--radius-card)] px-4 py-3.5 text-white text-sm focus:outline-none focus:border-brand-red/50 focus:ring-1 focus:ring-brand-red/50 transition-colors"
+              >
+                <option value="" disabled>
+                  Select a timezone
+                </option>
+                <option value="US Eastern Time">
+                  US Eastern Time (EST: UTC-5 // EDT: UTC-4)
+                </option>
+                <option value="US Central Time">
+                  US Central Time (CST: UTC-6 // CDT: UTC-5)
+                </option>
+                <option value="US Mountain Time">
+                  US Mountain Time (MST: UTC-7 // MDT: UTC-6)
+                </option>
+                <option value="US Pacific Time">
+                  US Pacific Time (PST: UTC-8 // PDT: UTC-7)
+                </option>
+              </select>
+              <p
+                id="timezoneAvailabilityHelp"
+                className="text-xs text-brand-gray-dark mt-1.5"
+              >
+                Please choose the timezone that works best for you.
+              </p>
+            </div>
+
 
             <div>
               <label
