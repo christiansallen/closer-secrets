@@ -514,17 +514,16 @@ function ApplicationSection() {
     e.preventDefault();
     setSubmitting(true);
 
-    const form = new FormData(e.currentTarget);
-
+    const form = e.target;
     const data = {
-      name: `${form.get("firstName")} ${form.get("lastName")}`,
-      email: form.get("email"),
-      phone: form.get("phone"),
-      state: form.get("state"),
-      country: form.get("country"),
-      timezoneAvailability: form.get("timezoneAvailability"),
-      message: form.get("experience"),
-      resumeLink: form.get("resumeLink"),
+      name: `${form.firstName.value} ${form.lastName.value}`,
+      email: form.email.value,
+      phone: form.phone.value,
+      state: form.state.value,
+      country: form.country.value,
+      timezoneAvailability: form.timezoneAvailability.value,
+      message: form.experience.value,
+      resumeLink: form.resumeLink.value,
       source: "Careers",
     };
 
